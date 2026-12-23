@@ -19,13 +19,13 @@
   <g transform="translate(50, 40)">
     <g class="container">
       <text x="0" y="20" class="title">Luca CM</text>
-      <text x="0" y="50" class="subtitle">THE CREACTIVE-CAT</text>
+      <text x="0" y="50" class="subtitle">LGI at Creactive</text>
       <line x1="0" y1="65" x2="800" y2="65" class="line" />
 
       <text x="0" y="100"><tspan class="key">Location</tspan><tspan x="140" class="val">Milan, Italy</tspan></text>
       <text x="0" y="125"><tspan class="key">Focus</tspan><tspan x="140" class="val">DevSecOPS - MLOPS - CryptOPS</tspan></text>
 
-      <text x="0" y="175"><tspan class="cmd"># ping</tspan><tspan class="cmd-arg"> --target CreactiveCAT</tspan></text>
+      <text x="0" y="175"><tspan class="cmd"># ping</tspan><tspan class="cmd-arg"> --target lgi@creactive</tspan></text>
 
       <text x="0" y="205"><tspan class="key">github</tspan><tspan x="140" class="val">github.com/creactivecat</tspan></text>
       <text x="0" y="230"><tspan class="key">pubkey ED A</tspan><tspan x="140" class="val">SHA256:aM9Hk/02y9OQrnl99WfCP0Ory9eL09JsfnBf1mpiEv4</tspan></text>
@@ -35,8 +35,8 @@
 
       <text x="0" y="335"><tspan class="prompt">&gt;</tspan><tspan class="val" dx="10">Engineering memory-safe cryptographic suites</tspan></text>
       <text x="0" y="360"><tspan class="prompt">&gt;</tspan><tspan class="val" dx="10">Fuzzing cryptographic handshakes and authentication flows</tspan></text>
-      <text x="0" y="385"><tspan class="prompt">&gt;</tspan><tspan class="val" dx="10">Hardening systems against side-channel vulnerabilities</tspan></text>
-      <text x="0" y="410"><tspan class="prompt">&gt;</tspan><tspan class="val" dx="10">Maintaining zero-trust infrastructure</tspan></text>
+      <text x="0" y="385"><tspan class="prompt">&gt;</tspan><tspan class="val" dx="10">Hardening systems</tspan></text>
+      <text x="0" y="410"><tspan class="prompt">&gt;</tspan><tspan class="val" dx="10">zero-trust</tspan></text>
     </g>
   </g>
 </svg>
